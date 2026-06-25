@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial de Movimientos - Bank JCID</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-dark text-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning shadow">
+        <div class="container">
+            <a class="navbar-brand text-warning fw-bold fs-3" href="menu.html">Bank JCID</a>
+            <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-bold">
+                    <li class="nav-item"><a class="nav-link text-light" href="menu.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-light" href="deposit.html">Depositar</a></li>
+                    <li class="nav-item"><a class="nav-link text-light" href="sendmoney.html">Enviar Dinero</a></li>
+                    <li class="nav-item"><a class="nav-link active text-warning" href="transactions.html">Movimientos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row mb-4 align-items-center">
+            <div class="col-md-6">
+                <h2 class="text-warning fw-bold"><i class="fa-solid fa-clock-rotate-left me-2"></i>Historial de Transacciones</h2>
+                <p class="text-secondary">Revisa y filtra el registro completo de tus movimientos financieros.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <div class="btn-group" role="group" aria-label="Filtros de transacciones">
+                    <button type="button" class="btn btn-warning fw-bold text-dark btn-sm">Todos</button>
+                    <button type="button" class="btn btn-outline-warning btn-sm text-light">Ingresos</button>
+                    <button type="button" class="btn btn-outline-warning btn-sm text-light">Egresos</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card bg-black border border-secondary shadow-lg p-4">
+            <div class="table-responsive">
+                <table class="table table-dark table-hover align-middle text-center mb-0">
+                    <thead>
+                        <tr class="text-warning border-secondary fs-6">
+                            <th class="text-start">Fecha y Hora</th>
+                            <th>ID Transacción</th>
+                            <th>Descripción</th>
+                            <th>Categoría</th>
+                            <th class="text-end">Monto</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-secondary">
+                            <td class="text-start text-secondary">20/06/2026 - 14:32</td>
+                            <td class="font-monospace small">TX-98471</td>
+                            <td class="text-white fw-bold">Juan Pérez</td>
+                            <td><span class="badge bg-danger">Transferencia Enviada</span></td>
+                            <td class="text-end text-danger fw-bold">-$15.000</td>
+                        </tr>
+                        <tr class="border-secondary">
+                            <td class="text-start text-secondary">18/06/2026 - 09:15</td>
+                            <td class="font-monospace small">TX-98210</td>
+                            <td class="text-white fw-bold">Abono por Ventanilla</td>
+                            <td><span class="badge bg-success">Depósito</span></td>
+                            <td class="text-end text-success fw-bold">+$45.000</td>
+                        </tr>
+                        <tr class="border-secondary">
+                            <td class="text-start text-secondary">15/06/2026 - 21:04</td>
+                            <td class="font-monospace small">TX-97554</td>
+                            <td class="text-white fw-bold">Suscripción Mensual Netflix</td>
+                            <td><span class="badge bg-secondary">Servicios</span></td>
+                            <td class="text-end text-danger fw-bold">-$8.490</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <nav aria-label="Navegación de historial" class="mt-4">
+                <ul class="pagination pagination-sm justify-content-center">
+                    <li class="page-item disabled"><a class="page-link bg-dark text-secondary border-secondary" href="#">Anterior</a></li>
+                    <li class="page-item active"><a class="page-link bg-warning text-dark border-warning fw-bold" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link bg-dark text-warning border-secondary" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link bg-dark text-warning border-secondary" href="#">Siguiente</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

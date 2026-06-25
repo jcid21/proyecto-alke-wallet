@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviar Dinero - Bank JCID</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-dark text-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning shadow">
+        <div class="container">
+            <a class="navbar-brand text-warning fw-bold fs-3" href="menu.html">Bank JCID</a>
+            <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-bold">
+                    <li class="nav-item"><a class="nav-link text-light" href="menu.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-light" href="deposit.html">Depositar</a></li>
+                    <li class="nav-item"><a class="nav-link active text-warning" href="sendmoney.html">Enviar Dinero</a></li>
+                    <li class="nav-item"><a class="nav-link text-light" href="transactions.html">Movimientos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row g-4">
+            
+            <div class="col-md-7">
+                <div class="card bg-black text-light border border-warning shadow-lg p-4 h-100">
+                    <h3 class="text-warning fw-bold mb-4"><i class="fa-solid fa-paper-plane me-2"></i>Nueva Transferencia</h3>
+                    
+                    <form id="send-money-form">
+                        <div class="mb-3">
+                            <label for="search-contact" class="form-label text-light">Destinatario Seleccionado</label>
+                            <input type="text" class="form-control bg-dark text-white border-secondary" id="search-contact" placeholder="Selecciona un contacto de la lista de la derecha..." readonly required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="send-amount" class="form-label text-warning fw-bold">Monto a Enviar</label>
+                            <div class="input-group input-group-lg">
+                                <span class="input-group-text bg-warning text-dark fw-bold border-0">$</span>
+                                <input type="number" class="form-control bg-dark text-white border-secondary fs-4" id="send-amount" placeholder="0" min="1" required>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2 mt-4">
+                            <button type="submit" class="btn btn-warning btn-lg fw-bold text-dark">Confirmar Transferencia</button>
+                            <a href="menu.html" class="btn btn-outline-secondary text-light">Cancelar</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-md-5">
+                <div class="card bg-dark text-light border border-secondary shadow-lg p-4 h-100">
+                    <h4 class="text-warning fw-bold mb-3"><i class="fa-solid fa-users me-2"></i>Contactos Agendados</h4>
+                    <p class="text-secondary small">Haz clic sobre un destinatario para cargar sus datos automáticamente en el formulario.</p>
+                    
+                    <div class="list-group">
+                        <button type="button" class="list-group-item list-group-item-action bg-black text-white border-secondary my-1 rounded contact-btn" data-name="Sofía Donoso (Cuenta Rut)">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1 text-warningfw-bold">Sofía Donoso</h6>
+                                <small class="text-secondary">Favorito</small>
+                            </div>
+                            <small class="text-secondary">CVU: 12345678901</small>
+                        </button>
+
+                        <button type="button" class="list-group-item list-group-item-action bg-black text-white border-secondary my-1 rounded contact-btn" data-name="Juan Pérez (Sobrino Ficticio)">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Juan Pérez</h6>
+                                <small class="text-secondary">Trabajo</small>
+                            </div>
+                            <small class="text-secondary">CVU: 98765432102</small>
+                        </button>
+
+                        <button type="button" class="list-group-item list-group-item-action bg-black text-white border-secondary my-1 rounded contact-btn" data-name="Carlos Mendoza (Bco Estado)">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Carlos Mendoza</h6>
+                                <small class="text-secondary">Familiar</small>
+                            </div>
+                            <small class="text-secondary">CVU: 45561237893</small>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/wallet.js"></script>
+</body>
+</html>
